@@ -2,6 +2,16 @@
  "versao": 1,
  "videos": [
   {
+   "id": "ul7t4M607-g",
+   "tipo": "explicativo",
+   "formato": "16:9",
+   "idioma": "pt",
+   "titulo": "Vou Contigo: organize o seu serviço de acompanhamento de pessoas mais velhas num lugar só",
+   "data": "2026-12-28",
+   "canal": "",
+   "fonte": "manual"
+  },
+  {
    "id": "1RQGIncJZXo",
    "tipo": "short",
    "formato": "9:16",
@@ -9,7 +19,7 @@
    "titulo": "Seu serviço acompanha pessoas mais velhas? Tire as visitas do caderno com o Vou Contigo #shorts",
    "data": "2026-12-28",
    "canal": "",
-   "fonte": "auto"
+   "fonte": "manual"
   }
  ]
 }
